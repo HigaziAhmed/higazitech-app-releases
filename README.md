@@ -7,7 +7,7 @@
 **بصمة شهادة التوقيع / Signing certificate (SHA-256):**
 
 ```
-E2:38:03:18:83:29:D0:9F:75:56:08:25:68:51:3A:88:2D:61:D2:4D:7E:57:B0:AD:EC:6A:B4:1B:40:BD:EB:02
+FD:D1:30:70:9E:FA:3F:2D:53:92:64:9B:E2:F5:0D:FA:AF:00:65:F9:BD:04:99:3C:3C:B8:57:D6:D0:AF:95:E7
 ```
 
 **الموقع / Website:** https://higotech.infinityfree.me/
